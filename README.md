@@ -51,11 +51,30 @@ Jacky-mdflow is a desktop plugin that formats Markdown notes for WeChat Official
 
 完整历史见 [更新日志](https://github.com/Jackywxsz/Jacky-mdflow/blob/main/CHANGELOG.md)。
 
-## 更多资源与反馈
+## 更多资源与联系
 
-- [Jacky 无限生长 · 个人站](https://www.jackywxsz.club/)
-- [问题反馈与功能建议](https://github.com/Jackywxsz/Jacky-mdflow/issues)
-- [安装与开发文档](https://github.com/Jackywxsz/Jacky-mdflow/tree/main/docs)
+- [问题反馈与功能建议](https://github.com/Jackywxsz/Jacky-mdflow/issues) · [安装与开发文档](https://github.com/Jackywxsz/Jacky-mdflow/tree/main/docs)
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="300" align="left">入口</th>
+      <th width="920" align="left">说明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td align="left"><a href="https://www.jackywxsz.club"><strong>AI 无限生长星球</strong></a></td><td align="left">Jacky 个人官网：深度写作与 AI 工作流教程、会员社群</td></tr>
+    <tr><td align="left"><a href="https://motioncool.dev/zh"><strong>MotionCool</strong></a> · <a href="https://github.com/Jackywxsz/motioncool">GitHub</a></td><td align="left">讲解动画 Agent Skill：6 款开源免费 + 8 款 Pro 画风，口播稿本地导出无水印 MP4</td></tr>
+    <tr><td align="left"><a href="https://github.com/Jackywxsz/DSH-Creator">DSH-Creator</a> · <a href="https://github.com/Jackywxsz/Jacky-illustration">纸蓝芽仔图解</a></td><td align="left">本地内容创作工作台与中文文章自动配图 Agent Skill</td></tr>
+    <tr><td align="left"><a href="https://x.com/Jackywxsz">X / Twitter（@Jackywxsz）</a></td><td align="left">关注开源工具上新与 AI 创作实战动态</td></tr>
+    <tr><td align="left">微信 <strong>jackywxsz</strong></td><td align="left">备注 <strong>Jacky-mdflow</strong>，交流排版用法或加入无限生长星球</td></tr>
+  </tbody>
+</table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jackywxsz/Jackywxsz/main/assets/wechat-qr.png" width="180" alt="Jacky 的微信二维码"><br>
+  扫码加微信 <code>jackywxsz</code>（备注 <strong>Jacky-mdflow</strong>，交流使用或加入无限生长星球）
+</p>
 
 ## 许可与致谢
 
